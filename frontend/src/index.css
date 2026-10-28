@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0A0F1D] text-slate-100 font-sans tracking-tight;
+    background-image: 
+      radial-gradient(circle at 50% 0%, rgba(20, 35, 65, 0.45) 0%, transparent 60%),
+      linear-gradient(to bottom, rgba(10, 15, 29, 0.98), rgba(10, 15, 29, 1));
+    background-attachment: fixed;
+  }
+}
+
+/* SOC Technical Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0F1D;
+}
+::-webkit-scrollbar-thumb {
+  background: #223354;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2C426B;
+}
+
+/* Subtle Technical Grid Lines Overlay (Optional SOC accent) */
+.soc-grid-bg {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(34, 51, 84, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 51, 84, 0.15) 1px, transparent 1px);
+}

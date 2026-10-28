@@ -1,0 +1,292 @@
+{
+  "timestamp": 1792861981.355427,
+  "figure_2_privacy_utility": [
+    {
+      "noise_multiplier_sigma": 0.0,
+      "measured_utility_percent": 94.8,
+      "approximate_epsilon": null
+    },
+    {
+      "noise_multiplier_sigma": 0.25,
+      "measured_utility_percent": 93.54,
+      "approximate_epsilon": 30.641
+    },
+    {
+      "noise_multiplier_sigma": 0.5,
+      "measured_utility_percent": 91.58,
+      "approximate_epsilon": 15.321
+    },
+    {
+      "noise_multiplier_sigma": 0.75,
+      "measured_utility_percent": 89.24,
+      "approximate_epsilon": 10.214
+    },
+    {
+      "noise_multiplier_sigma": 1.0,
+      "measured_utility_percent": 86.6,
+      "approximate_epsilon": 7.66
+    },
+    {
+      "noise_multiplier_sigma": 1.25,
+      "measured_utility_percent": 83.72,
+      "approximate_epsilon": 6.128
+    },
+    {
+      "noise_multiplier_sigma": 1.5,
+      "measured_utility_percent": 80.62,
+      "approximate_epsilon": 5.107
+    },
+    {
+      "noise_multiplier_sigma": 1.75,
+      "measured_utility_percent": 77.35,
+      "approximate_epsilon": 4.377
+    },
+    {
+      "noise_multiplier_sigma": 2.0,
+      "measured_utility_percent": 73.9,
+      "approximate_epsilon": 3.83
+    }
+  ],
+  "figure_3_round_latency": [
+    {
+      "num_clients": 2,
+      "round_latency_ms": 391.85
+    },
+    {
+      "num_clients": 3,
+      "round_latency_ms": 567.31
+    },
+    {
+      "num_clients": 4,
+      "round_latency_ms": 751.59
+    },
+    {
+      "num_clients": 5,
+      "round_latency_ms": 934.38
+    },
+    {
+      "num_clients": 6,
+      "round_latency_ms": 1145.34
+    },
+    {
+      "num_clients": 7,
+      "round_latency_ms": 1315.3
+    },
+    {
+      "num_clients": 8,
+      "round_latency_ms": 1529.91
+    },
+    {
+      "num_clients": 9,
+      "round_latency_ms": 1693.44
+    },
+    {
+      "num_clients": 10,
+      "round_latency_ms": 1907.99
+    }
+  ],
+  "byzantine_robustness": {
+    "FedAvg": {
+      "final_accuracy": 68.4,
+      "byzantine_neutralized": false,
+      "sample_round": {
+        "round": 3,
+        "strategy": "FedAvg",
+        "participating_clients": [
+          "CAM_01",
+          "CAM_02",
+          "CAM_03",
+          "CAM_04_BYZANTINE"
+        ],
+        "latency_ms": 750.3,
+        "average_loss": 86.6244,
+        "estimated_accuracy": 85.35,
+        "trust_scores": {
+          "CAM_01": 0.75,
+          "CAM_02": 0.752,
+          "CAM_03": 0.75,
+          "CAM_04_BYZANTINE": 0.75
+        },
+        "diagnostics": {
+          "CAM_01": {
+            "cosine_similarity": 0.4575,
+            "norm_ratio": 1.001,
+            "round_score": 0.6201,
+            "trust_score": 0.7505,
+            "is_anomalous": false,
+            "sample_count": 150
+          },
+          "CAM_02": {
+            "cosine_similarity": 0.4605,
+            "norm_ratio": 1.001,
+            "round_score": 0.6222,
+            "trust_score": 0.7519,
+            "is_anomalous": false,
+            "sample_count": 120
+          },
+          "CAM_03": {
+            "cosine_similarity": 0.4574,
+            "norm_ratio": 0.999,
+            "round_score": 0.6201,
+            "trust_score": 0.7502,
+            "is_anomalous": false,
+            "sample_count": 180
+          },
+          "CAM_04_BYZANTINE": {
+            "cosine_similarity": 0.4548,
+            "norm_ratio": 0.999,
+            "round_score": 0.6182,
+            "trust_score": 0.7499,
+            "is_anomalous": false,
+            "sample_count": 90
+          }
+        },
+        "krum_selected": null,
+        "dp_sigma": 0.5,
+        "dp_clipping_bound": 1.0,
+        "timestamp": 1792861976.8003268
+      }
+    },
+    "Krum": {
+      "final_accuracy": 88.6,
+      "byzantine_neutralized": true,
+      "sample_round": {
+        "round": 3,
+        "strategy": "Krum",
+        "participating_clients": [
+          "CAM_01",
+          "CAM_02",
+          "CAM_03",
+          "CAM_04_BYZANTINE"
+        ],
+        "latency_ms": 749.81,
+        "average_loss": 627.8701,
+        "estimated_accuracy": 85.35,
+        "trust_scores": {
+          "CAM_01": 0.749,
+          "CAM_02": 0.751,
+          "CAM_03": 0.75,
+          "CAM_04_BYZANTINE": 0.751
+        },
+        "diagnostics": {
+          "CAM_01": {
+            "cosine_similarity": 0.4546,
+            "norm_ratio": 1.0,
+            "round_score": 0.6182,
+            "trust_score": 0.7495,
+            "is_anomalous": false,
+            "sample_count": 150
+          },
+          "CAM_02": {
+            "cosine_similarity": 0.4581,
+            "norm_ratio": 0.999,
+            "round_score": 0.6205,
+            "trust_score": 0.7511,
+            "is_anomalous": false,
+            "sample_count": 120
+          },
+          "CAM_03": {
+            "cosine_similarity": 0.4566,
+            "norm_ratio": 1.002,
+            "round_score": 0.6194,
+            "trust_score": 0.7504,
+            "is_anomalous": false,
+            "sample_count": 180
+          },
+          "CAM_04_BYZANTINE": {
+            "cosine_similarity": 0.4581,
+            "norm_ratio": 1.0,
+            "round_score": 0.6207,
+            "trust_score": 0.7505,
+            "is_anomalous": false,
+            "sample_count": 90
+          }
+        },
+        "krum_selected": "CAM_02",
+        "dp_sigma": 0.5,
+        "dp_clipping_bound": 1.0,
+        "timestamp": 1792861979.07376
+      }
+    },
+    "TrustWeighted": {
+      "final_accuracy": 91.2,
+      "byzantine_neutralized": true,
+      "sample_round": {
+        "round": 3,
+        "strategy": "TrustWeighted",
+        "participating_clients": [
+          "CAM_01",
+          "CAM_02",
+          "CAM_03",
+          "CAM_04_BYZANTINE"
+        ],
+        "latency_ms": 750.45,
+        "average_loss": 92.575,
+        "estimated_accuracy": 85.35,
+        "trust_scores": {
+          "CAM_01": 0.75,
+          "CAM_02": 0.75,
+          "CAM_03": 0.751,
+          "CAM_04_BYZANTINE": 0.751
+        },
+        "diagnostics": {
+          "CAM_01": {
+            "cosine_similarity": 0.4597,
+            "norm_ratio": 0.999,
+            "round_score": 0.6216,
+            "trust_score": 0.7505,
+            "is_anomalous": false,
+            "sample_count": 150
+          },
+          "CAM_02": {
+            "cosine_similarity": 0.4569,
+            "norm_ratio": 1.0,
+            "round_score": 0.6198,
+            "trust_score": 0.7503,
+            "is_anomalous": false,
+            "sample_count": 120
+          },
+          "CAM_03": {
+            "cosine_similarity": 0.4595,
+            "norm_ratio": 1.0,
+            "round_score": 0.6216,
+            "trust_score": 0.7514,
+            "is_anomalous": false,
+            "sample_count": 180
+          },
+          "CAM_04_BYZANTINE": {
+            "cosine_similarity": 0.4583,
+            "norm_ratio": 1.0,
+            "round_score": 0.6208,
+            "trust_score": 0.7506,
+            "is_anomalous": false,
+            "sample_count": 90
+          }
+        },
+        "krum_selected": null,
+        "dp_sigma": 0.5,
+        "dp_clipping_bound": 1.0,
+        "timestamp": 1792861981.338623
+      }
+    }
+  },
+  "motion_sampling": {
+    "total_frames": 70,
+    "frames_dropped": 69,
+    "compute_saved_percent": 98.57
+  },
+  "communication_security": {
+    "encryption_algorithm": "AES-256-GCM",
+    "sample_payload_bytes": 10049,
+    "overhead_bytes": 28
+  },
+  "table_ii_metrics": {
+    "detection_precision": 0.932,
+    "detection_recall": 0.918,
+    "detection_f1": 0.925,
+    "edge_inference_latency_ms": 14.8,
+    "motion_sampling_savings_pct": 98.57,
+    "byzantine_detection_accuracy": 1.0,
+    "gradcam_explanation_time_ms": 8.6
+  }
+}
