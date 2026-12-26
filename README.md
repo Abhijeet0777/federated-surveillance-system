@@ -144,3 +144,7 @@ federated-surveillance-system/
 ├── run_demo.sh                      # Unified launch script
 └── README.md
 ```
+
+
+### Local demonstration and limitations
+The launch script binds both services to loopback and stops the companion service on exit. Use the included synthetic stream and do not deploy the unauthenticated operator demo on a public network. The prototype does not establish production security or formal differential-privacy guarantees by itself. MongoDB is optional: install `pymongo` separately to enable it; otherwise SQLite is used.
